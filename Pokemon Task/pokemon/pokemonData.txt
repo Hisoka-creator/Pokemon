@@ -1,0 +1,4 @@
+2025-1,Fluffy,Water,25,Water Slash,30
+2025-2,Imber,Earth,25,Earth Shake,50
+2025-3,BirdFLue,Air,25,Air Poison,30
+2024-4,FireFox,Fire,25,Fire Kiss,30
